@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kartik & Palak Wedding Invitation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles for elegance and church theme */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f3f0; /* Off-white/Cream background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .invitation-card {
+            max-width: 480px;
+            width: 100%;
+            background-color: #ffffff;
+            border: 1px solid #d4c2a9; /* Soft gold border */
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            padding: 1.5rem;
+            text-align: center;
+            border-radius: 12px;
+        }
+        .couple-name {
+            font-family: 'Playfair Display', serif;
+            color: #7a5a40; /* Deep brown/Maroon for elegance */
+        }
+        .host-line, .detail-text {
+            color: #4a4a4a;
+        }
+        .detail-box {
+            background-color: #fcf8f5;
+            border-left: 4px solid #d4c2a9;
+            padding: 0.75rem 0.5rem;
+            margin: 1rem 0;
+            border-radius: 4px;
+        }
+        .ornament {
+            color: #d4c2a9; /* Soft Gold */
+            font-size: 1.5rem;
+            margin: 0.5rem 0;
+            font-family: 'Playfair Display', serif;
+            line-height: 1;
+        }
+        .button-primary {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.75rem 1.5rem;
+            background-color: #7a5a40;
+            color: #ffffff;
+            font-weight: 600;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+        .button-primary:hover {
+            background-color: #a07d64;
+        }
+        .gemini-button {
+            background-color: #2563eb;
+            color: white;
+            transition: background-color 0.3s;
+        }
+        .gemini-button:hover {
+            background-color: #1e40af;
+        }
+        #blessing-output {
+            margin-top: 1rem;
+            padding: 1rem;
+            border: 1px dashed #d4c2a9;
+            border-radius: 8px;
+            min-height: 60px;
+            font-style: italic;
+            color: #333;
+            text-align: left;
+            white-space: pre-wrap;
+        }
+        @media (min-width: 640px) {
+            .invitation-card {
+                padding: 3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="invitation-card">
+        <!-- Spiritual Header -->
+        <p class="host-line text-sm mb-4 tracking-wider">
+            With the Grace and Blessings of God
+        </p>
+        <!-- Host Line - Updated with both names -->
+        <p class="host-line text-lg mb-2 font-bold">
+            Nisha Madaan and Raj Kumar Madaan
+        </p>
+        <p class="host-line text-md mb-6 font-semibold">
+            humbly request your presence and prayers at the marriage of their son
+        </p>
+        <!-- Couple Names -->
+        <h1 class="couple-name text-5xl font-extrabold tracking-tight mb-2">
+            Kartik
+        </h1>
+        <p class="ornament text-3xl font-bold italic mb-4">
+            &
+        </p>
+        <h1 class="couple-name text-5xl font-extrabold tracking-tight mb-8">
+            Palak
+        </h1>
+        <p class="host-line text-base mb-8 italic">
+            "What God has joined together, let no one separate." - Mark 10:9
+        </p>
+        <!-- Date and Time Details -->
+        <div class="detail-box">
+            <p class="detail-text text-lg font-semibold mb-1">
+                Thursday, November 23rd, 2025
+            </p>
+            <p class="detail-text text-base">
+                The Wedding Ceremony begins at **8:00 P.M. onwards**
+            </p>
+            <p class="detail-text text-base mt-2">
+                Dinner Reception to follow.
+            </p>
+        </div>
+        <!-- Venue Details - Updated -->
+        <div class="mt-8">
+            <h2 class="host-line text-xl font-bold mb-2 uppercase tracking-widest">
+                Venue
+            </h2>
+            <p class="detail-text text-lg font-medium">
+                Samar Grand
+            </p>
+            <p class="detail-text text-sm mb-4">
+                Opposite ILSS Ashwani Hospital
+            </p>
+            <!-- Google Maps Link -->
+            <a href="https://www.google.com/maps/search/Samar+Grand+Opposite+ILSS+Ashwani+Hospital" target="_blank" class="button-primary">
+                View Directions
+            </a>
+        </div>
+        <!-- RSVP Details - Updated -->
+        <div class="mt-8 pt-4 border-t border-gray-200">
+            <p class="host-line text-base italic mb-4">
+                Your love, prayers, and fellowship are the greatest gifts to the couple.
+            </p>
+            <h3 class="font-bold text-gray-700 mb-2">Kindly RSVP:</h3>
+            <p class="text-sm text-gray-600">
+                Nisha Madaan: <a href="tel:8700028227" class="text-blue-700 hover:underline">8700028227</a>
+            </p>
+            <p class="text-sm text-gray-600">
+                Raj Kumar Madaan: <a href="tel:9811369950" class="text-blue-700 hover:underline">9811369950</a>
+            </p>
+        </div>
+        <!-- Prayer and Blessing Generator -->
+        <div class="mt-8 pt-4 border-t border-gray-200">
+            <h3 class="font-bold text-gray-800 mb-4">A Gift of Prayer for the Couple</h3>
+            <button id="generate-blessing-btn"
+                    class="w-full py-3 font-semibold rounded-lg shadow-md gemini-button"
+                    onclick="showBlessing()">
+                ✨ Show a Prayer & Blessing
+            </button>
+            <div id="blessing-output" class="text-center text-gray-500">
+                Click the button above to see a blessing for Kartik and Palak!
+            </div>
+        </div>
+    </div>
+<script>
+    // --- Biblical Marriage Blessings ---
+    const blessings = [
+        "May the Lord bless your marriage with love, joy, and faithfulness. 'Love is patient, love is kind' (1 Corinthians 13:4). May you both grow together in grace and walk hand in hand all the days of your life.",
+        "May God grant you both the strength to keep your covenant and the wisdom to cherish each other. 'Therefore what God has joined together, let no one separate' (Mark 10:9). Blessings on your union!",
+        "May your love reflect the love of Christ for His church. 'Husbands, love your wives, just as Christ loved the church' (Ephesians 5:25). May your home be filled with peace, joy, and abundant grace.",
+        "May the Lord establish your home on the foundation of faith, hope, and love. 'Unless the Lord builds the house, the builders labor in vain' (Psalm 127:1). May He guide you both in all your ways.",
+        "May God bless you with a lifetime of companionship and joy. 'Two are better than one, because they have a good return for their labor' (Ecclesiastes 4:9). May you support and uplift each other always.",
+        "May your marriage be a testimony of God's faithfulness. 'I have found the one whom my soul loves' (Song of Solomon 3:4). May the Lord shower you with His blessings and keep you in His perfect peace.",
+        "May the Lord fill your hearts with patience, kindness, and understanding. 'Above all, love each other deeply, because love covers over a multitude of sins' (1 Peter 4:8). May your union be blessed abundantly.",
+        "May God grant you both a love that grows stronger with each passing day. 'Love never fails' (1 Corinthians 13:8). May His presence dwell in your home and guide you in all things.",
+        "May the Lord bless you with joy in times of celebration and comfort in times of trial. 'A cord of three strands is not quickly broken' (Ecclesiastes 4:12). May God be at the center of your marriage always.",
+        "May your marriage be rooted in faith and flourish in love. 'Love one another as I have loved you' (John 13:34). May the Lord bless your journey together and grant you many years of happiness.",
+        "May God's grace be upon your marriage, and may His love fill your home. 'Be completely humble and gentle; be patient, bearing with one another in love' (Ephesians 4:2). Blessings on your beautiful union!",
+        "May the Lord guide your steps and keep you in perfect harmony. 'Live in harmony with one another' (Romans 12:16). May your love be a beacon of hope and inspiration to all who know you."
+    ];
+
+    // Function to display a random blessing
+    function showBlessing() {
+        const outputDiv = document.getElementById('blessing-output');
+        const randomIndex = Math.floor(Math.random() * blessings.length);
+        const selectedBlessing = blessings[randomIndex];
+        
+        outputDiv.innerHTML = `<span class="text-gray-800 font-medium leading-relaxed block">${selectedBlessing}</span>`;
+    }
+</script>
+</body>
+</html>
